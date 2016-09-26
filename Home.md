@@ -50,7 +50,7 @@ if (message == WM_NCCALCSIZE) {
 }
 ```
 
-We shift the client area inward on top and make sure it doesn't envelop the transparent padding and the 1px border. After this, you will have to handle `WM_NCHITTEST` and according to your margins parametrization, make sure that the resizing handles appear in the right places. A simple variant can be found in the sample.
+We extend the client area on top (by not doing anything) and make sure it doesn't envelop the transparent padding and the 1px border on the sides (shrink). After this, you will have to handle `WM_NCHITTEST` and according to your margins parametrization, make sure that the resizing handles appear in the right places. A simple variant can be found in the sample.
 
 ## Is this really all there is to it?
 
